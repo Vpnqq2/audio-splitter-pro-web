@@ -5,4 +5,4 @@
  *              (required for visitors in the EEA, UK and Switzerland). The built-in banner is then hidden.
  * Ads are shown only on the information pages (guides, about...), never on the splitter itself.
  */
-window.ADS = { client: "ca-pub-8109768185636259", googleCmp: false };
+window.ADS = { client: "ca-pub-8109768185636259", googleCmp: true };
